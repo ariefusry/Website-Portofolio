@@ -6,6 +6,7 @@ import { useLang } from "@/lib/lang-context";
 import { UI } from "@/lib/i18n";
 import { SmartImage } from "@/components/ui/SmartImage";
 import { CtaLink } from "@/components/ui/CtaLink";
+import { AsciiField } from "@/components/ui/AsciiField";
 import type { Profile } from "@/lib/types";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -49,6 +50,12 @@ export function Hero({ profile }: { profile: Profile }) {
       className="section-x relative flex flex-col overflow-clip pt-6 md:pt-8 lg:min-h-[calc(100svh-var(--header-h))] lg:pt-[3.5vh]"
     >
       <div className="section-inner relative flex flex-1 flex-col lg:justify-between">
+        <AsciiField
+          className={`absolute inset-x-0 bottom-0 z-0 mx-auto h-[360px] w-full transition-opacity duration-500 motion-reduce:transition-none sm:h-[410px] lg:h-[min(74svh,640px)] lg:w-[min(42vw,560px)] ${
+            photoDim ? "lg:motion-safe:opacity-45" : ""
+          }`}
+        />
+
         {/*
           Nama lengkap tampil sebagai judul poster editorial di desktop:
           sejajar poros tengah dengan pil navbar melayang, dan menciptakan
