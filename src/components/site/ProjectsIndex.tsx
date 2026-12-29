@@ -7,7 +7,7 @@ import { ProjectCard } from "./ProjectCard";
 import type { Project } from "@/lib/types";
 
 /** Paginasi baru berguna kalau proyeknya sudah lebih dari satu layar penuh. */
-export const PER_PAGE = 9;
+export const PER_PAGE = 12;
 
 export function ProjectsIndex({
   projects,
